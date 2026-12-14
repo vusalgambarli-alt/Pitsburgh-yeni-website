@@ -23,7 +23,9 @@
    "cover": true,
    "caption": "The LG washer during the visit, with a drain pump resting on the lid.",
    "card_alt": "LG top-load washer and drain pump",
-   "crm_attachment": "b599f7d5-0d93-4861-821e-f9131ba9dcec"
+   "crm_attachment": "b599f7d5-0d93-4861-821e-f9131ba9dcec",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "LG washer rating label showing model WT7300CW",
@@ -43,7 +45,9 @@
    ],
    "file": "lg-wt7300cw-rating-label.webp",
    "caption": "Rating label with the model number. Serial number and barcodes blurred.",
-   "crm_attachment": "6d26c99c-9065-4a03-b5df-e531aa860678"
+   "crm_attachment": "6d26c99c-9065-4a03-b5df-e531aa860678",
+   "width": 960,
+   "height": 720
   }
  ],
  "own_cta": true,
