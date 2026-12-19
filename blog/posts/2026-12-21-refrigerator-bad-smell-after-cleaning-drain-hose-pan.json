@@ -1,0 +1,88 @@
+{
+ "ref": "45533ef4979ad602d6f2c194bb0da02cd3ea61a0c166734e70cdfee0d982b1b0",
+ "zip": "",
+ "city": "",
+ "desc": "You emptied the fridge, scrubbed the drip tray and used bleach, but the odor is back. Here is where a lingering refrigerator smell usually hides and what a technician checks.",
+ "kind": "guide",
+ "slug": "refrigerator-bad-smell-after-cleaning-drain-hose-pan",
+ "brand": "KitchenAid",
+ "model": "KRFF707ESS01",
+ "short": "Fridge smell won't go away",
+ "title": "Refrigerator Still Smells After You Cleaned It? Look at the Defrost Drain Path",
+ "photos": [
+  {
+   "alt": "Stainless KitchenAid French-door refrigerator with an ice and water dispenser",
+   "blur": [
+    [
+     0.55,
+     0.33,
+     0.71,
+     0.44
+    ]
+   ],
+   "file": "kitchenaid-french-door-refrigerator-odor.webp",
+   "cover": true,
+   "caption": "A KitchenAid French-door refrigerator checked for an odor that came back after the owner cleaned the drip tray with bleach.",
+   "card_alt": "KitchenAid French-door refrigerator",
+   "crm_attachment": "e6789ce6-1406-4add-8e11-017b539442fd"
+  },
+  {
+   "alt": "KitchenAid refrigerator label showing model KRFF707ESS01",
+   "blur": [
+    [
+     0.36,
+     0.38,
+     0.49,
+     0.74
+    ]
+   ],
+   "file": "kitchenaid-krff707ess01-model-label.webp",
+   "caption": "The model label inside the fresh-food section. Serial number blurred.",
+   "crm_attachment": "ad921130-1290-44c1-9b29-2b3856ea72da"
+  }
+ ],
+ "own_cta": false,
+ "related": [
+  [
+   "Refrigerator not cooling",
+   "/guides/refrigerator-not-cooling/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "A deep clean that didn't work",
+   "html": "<p>On this KitchenAid French-door model, the owner had already done everything most guides suggest: pulled the drip tray, washed it, wiped the interior with bleach. A few days later the sour smell was back, and the suspicion turned to the water line.</p><p>That pattern is common. If an odor survives a thorough clean, it usually comes from a place you can't reach with a sponge.</p>{photo:0}"
+  },
+  {
+   "h": "Where refrigerator odors really live",
+   "html": "<ul><li><strong>The defrost drain hose.</strong> Several times a day the fridge melts frost off the evaporator coil. That water runs through a small hose down to a pan under the cabinet. Food particles and slime can collect in the hose and start to smell.</li><li><strong>The drain pan.</strong> The pan sits near the compressor so the water evaporates. If it cracks or stays wet and dirty, it can smell — and it is often hidden behind a rear or lower panel, not the front grille.</li><li><strong>Evaporator area airflow.</strong> The evaporator fan pushes air across the coil and into the compartments. If the air path carries odor, every shelf smells the same no matter how clean it is.</li><li><strong>Forgotten spills.</strong> Liquid under crisper drawers or in door-shelf seams.</li></ul>"
+  },
+  {
+   "h": "What the technician did on this one",
+   "html": "<p>The technician cleaned the hose that carries defrost water down to the pan and checked the evaporator fan. The pan itself was left as the next step: if the smell returned, replacing the pan would be the remaining fix. The water line the owner suspected was not where the work was done.</p>{photo:1}"
+  },
+  {
+   "h": "Safe checks you can do",
+   "html": "<ul><li>Look for standing water or ice on the floor of the freezer or under the crisper drawers — a sign the defrost drain is slow.</li><li>Smell the lower front grille while the fridge runs. A stronger odor there points toward the drain pan area.</li><li>Use an open box of baking soda and replace the water filter if it is overdue; neither fixes a dirty drain path, but both rule out simple causes.</li><li>Throw out anything with a broken seal, and check meat drawers for leaks under the liner.</li></ul>"
+  },
+  {
+   "h": "What to avoid",
+   "html": "<ul><li>Don't pour bleach into the drain opening without knowing where it goes — the pan sits near the compressor and wiring.</li><li>Don't pull the fridge out and remove back panels while it is plugged in.</li><li>Don't mask the smell with sprays; odors in the air path come straight back.</li></ul>"
+  },
+  {
+   "h": "When to book a technician",
+   "html": "<p>Call for service if the smell returns within a week of cleaning, if you see water under the drawers, or if the freezer is building frost on the back wall. Those point to the drain system, and reaching it usually means removing panels.</p>"
+  },
+  {
+   "h": "Repair or replace?",
+   "html": "<p>A cleaned drain hose or a new drain pan is a small job compared with a new French-door refrigerator. As long as the fridge cools well, an odor problem alone is almost never a reason to replace it.</p>"
+  }
+ ],
+ "appliance": "Refrigerator",
+ "card_text": "When a fridge still smells after a deep clean, the source is often the defrost water path behind the panels, not the shelves.",
+ "published": "2026-12-21",
+ "seo_title": "Fridge Smells Bad After Cleaning | Defrost Drain Hose and Pan",
+ "card_title": "The Smell That Bleach Can't Reach",
+ "repair_date": "2026-12-21",
+ "product_name": "KitchenAid KRFF707ESS01 French-door refrigerator"
+}
