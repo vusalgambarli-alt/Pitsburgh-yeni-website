@@ -24,7 +24,9 @@
    "cover": true,
    "caption": "A KitchenAid French-door refrigerator checked for an odor that came back after the owner cleaned the drip tray with bleach.",
    "card_alt": "KitchenAid French-door refrigerator",
-   "crm_attachment": "e6789ce6-1406-4add-8e11-017b539442fd"
+   "crm_attachment": "e6789ce6-1406-4add-8e11-017b539442fd",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "KitchenAid refrigerator label showing model KRFF707ESS01",
@@ -38,7 +40,9 @@
    ],
    "file": "kitchenaid-krff707ess01-model-label.webp",
    "caption": "The model label inside the fresh-food section. Serial number blurred.",
-   "crm_attachment": "ad921130-1290-44c1-9b29-2b3856ea72da"
+   "crm_attachment": "ad921130-1290-44c1-9b29-2b3856ea72da",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": false,
