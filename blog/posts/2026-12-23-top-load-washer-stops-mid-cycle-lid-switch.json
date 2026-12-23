@@ -24,7 +24,9 @@
    "cover": true,
    "caption": "A Maytag Centennial top-loader that started a cycle and then stopped partway through.",
    "card_alt": "Maytag Centennial top-load washer",
-   "crm_attachment": "da9b650d-5454-45a5-9209-9ed38e5e2054"
+   "crm_attachment": "da9b650d-5454-45a5-9209-9ed38e5e2054",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "Maytag washer label showing model MVWC6ESWW1",
@@ -38,7 +40,9 @@
    ],
    "file": "maytag-mvwc6esww1-model-label.webp",
    "caption": "The model label under the lid. Serial number and its barcode blurred.",
-   "crm_attachment": "ec152992-e220-4f4e-bf5e-f2a017e796bb"
+   "crm_attachment": "ec152992-e220-4f4e-bf5e-f2a017e796bb",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": false,
