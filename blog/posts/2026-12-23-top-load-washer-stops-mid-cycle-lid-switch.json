@@ -1,0 +1,88 @@
+{
+ "ref": "05cc30f704525c20ce01f30453e5bcd4b563acc844d5c5b09d5c1a9afec9a0bc",
+ "zip": "",
+ "city": "",
+ "desc": "A top-loader that fills, runs a little and then quits is often a lid switch problem. How the switch works, what you can check, and why it should never be bypassed.",
+ "kind": "guide",
+ "slug": "top-load-washer-stops-mid-cycle-lid-switch",
+ "brand": "Maytag",
+ "model": "MVWC6ESWW1",
+ "short": "Washer stops mid-cycle",
+ "title": "Top-Load Washer Starts, Then Just Stops Mid-Cycle? Check the Lid Switch Story",
+ "photos": [
+  {
+   "alt": "White Maytag Centennial top-load washer next to a utility sink",
+   "blur": [
+    [
+     0.29,
+     0.34,
+     0.49,
+     0.47
+    ]
+   ],
+   "file": "maytag-centennial-top-load-washer-stops.webp",
+   "cover": true,
+   "caption": "A Maytag Centennial top-loader that started a cycle and then stopped partway through.",
+   "card_alt": "Maytag Centennial top-load washer",
+   "crm_attachment": "da9b650d-5454-45a5-9209-9ed38e5e2054"
+  },
+  {
+   "alt": "Maytag washer label showing model MVWC6ESWW1",
+   "blur": [
+    [
+     0.47,
+     0.33,
+     0.63,
+     1
+    ]
+   ],
+   "file": "maytag-mvwc6esww1-model-label.webp",
+   "caption": "The model label under the lid. Serial number and its barcode blurred.",
+   "crm_attachment": "ec152992-e220-4f4e-bf5e-f2a017e796bb"
+  }
+ ],
+ "own_cta": false,
+ "related": [
+  [
+   "Washer not draining",
+   "/guides/washer-not-draining/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "What the owner saw",
+   "html": "<p>The washer had started a load normally. After a short while it simply stopped — no draining, no spinning, nothing more. Restarting didn't carry it through the cycle.</p><p>On this Maytag Centennial, the diagnosis was a faulty lid (door) switch that needed to be replaced.</p>{photo:0}"
+  },
+  {
+   "h": "Why one small switch can stop everything",
+   "html": "<p>Top-load washers are built so the basket can't agitate or spin with the lid open. A switch under the lid opening tells the controls the lid is shut. On many models it also locks the lid during spin.</p><p>When that switch wears out, its contacts can open and close unpredictably. The washer may fill fine (some models allow filling with the lid up), then stop the moment it needs to agitate or spin because the signal drops out. To the owner it looks like the machine gave up halfway.</p>"
+  },
+  {
+   "h": "Other causes of a mid-cycle stop",
+   "html": "<ul><li><strong>A slow drain.</strong> If the water doesn't leave in time, many washers pause or stop. A sock in the pump or a kinked drain hose is enough.</li><li><strong>A tripped outlet or breaker.</strong> If the control panel is completely dark, check power before anything else.</li><li><strong>An overloaded tub.</strong> Heavy, soaked bedding can stall the motor or trigger an imbalance stop.</li><li><strong>A failing motor or control.</strong> Less common, and usually comes with other signs such as a burning smell or humming without movement.</li></ul>"
+  },
+  {
+   "h": "Simple checks before calling",
+   "html": "<ul><li>Close the lid firmly and watch the status lights. If a 'lid locked' light never comes on, the lid switch area is the prime suspect.</li><li>Look at the striker on the underside of the lid. A cracked or bent tab won't press the switch properly.</li><li>Check that water drains: with the washer unplugged, look at the drain hose for kinks behind the machine.</li><li>Unplug the washer for a minute, plug it back in and start a short rinse-and-spin cycle.</li></ul>"
+  },
+  {
+   "h": "Never fool the switch",
+   "html": "<p>It's common online advice to tape, jumper or wedge a lid switch so the washer runs. Don't. The switch is what stops a spinning basket while hands are inside it. A bypassed switch can also hide a lid lock problem that later lets the lid open mid-spin.</p>{photo:1}"
+  },
+  {
+   "h": "When a technician makes sense",
+   "html": "<p>If the lid is closing properly, the washer drains, and it still stops partway, the switch and its wiring need testing with a meter. Replacing the switch usually means removing the console or the top panel, which is quicker with the right model number and part in hand.</p>"
+  },
+  {
+   "h": "Repair or replace?",
+   "html": "<p>A lid switch is one of the more affordable washer repairs. On a straightforward machine like this one, with no sign of tub, motor or transmission trouble, repairing it is the sensible choice.</p>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "A washer that starts and then stops with no warning often isn't 'dead' — it may simply no longer believe the lid is closed.",
+ "published": "2026-12-23",
+ "seo_title": "Top-Load Washer Stops Mid-Cycle | Lid Switch Explained",
+ "card_title": "Runs a Minute, Then Quits",
+ "repair_date": "2026-12-23",
+ "product_name": "Maytag Centennial MVWC6ESWW1 top-load washer"
+}
