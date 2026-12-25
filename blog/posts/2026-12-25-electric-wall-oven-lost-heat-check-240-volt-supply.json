@@ -1,0 +1,89 @@
+{
+ "ref": "edc003424a1ccde0958ba8d6276fd4ae0b6f96aaf4ed5f9f36af490c9a5758d8",
+ "zip": "",
+ "city": "",
+ "desc": "An electric oven that cools down and then stops can have a fault in its supply, not the oven. How a 240-volt circuit works, what the signs are, and who should fix it.",
+ "kind": "guide",
+ "slug": "electric-wall-oven-lost-heat-check-240-volt-supply",
+ "brand": "Samsung",
+ "model": "NV31T4551SS/AA",
+ "short": "Wall oven lost heat",
+ "title": "Electric Wall Oven Lost Heat, Then Quit? The Problem May Be the House Wiring",
+ "photos": [
+  {
+   "alt": "Samsung electric wall oven pulled out of its cabinet for testing",
+   "blur": [
+    [
+     0.23,
+     0.28,
+     0.38,
+     0.4
+    ],
+    [
+     0.83,
+     0.52,
+     0.93,
+     0.76
+    ]
+   ],
+   "file": "samsung-wall-oven-pulled-out-no-heat.webp",
+   "cover": true,
+   "caption": "The wall oven pulled out of its cabinet so the supply could be checked behind it.",
+   "card_alt": "Samsung wall oven pulled out of the cabinet",
+   "crm_attachment": "3891dab5-ecab-4bc2-91cf-ce391e1e0b77"
+  },
+  {
+   "alt": "Samsung oven rating label in the door frame showing model NV31T4551SS/AA",
+   "blur": [
+    [
+     0.49,
+     0.37,
+     0.65,
+     0.76
+    ]
+   ],
+   "file": "samsung-nv31t4551ss-oven-label.webp",
+   "caption": "The rating label in the door frame. Serial number and its barcode blurred.",
+   "crm_attachment": "8cab4961-ef6d-4b5f-951e-eb6b7ed0a3a7"
+  }
+ ],
+ "own_cta": false,
+ "related": [],
+ "sections": [
+  {
+   "h": "The symptom: heat faded, then nothing",
+   "html": "<p>The owner noticed the oven's temperature dropping during cooking, and then it stopped heating altogether. That sounds like a failed element or control. On this Samsung wall oven, the technician found something different: there was no 240 volts reaching the oven's electrical connection. The next step was for an electrician to check the supply.</p>{photo:0}"
+  },
+  {
+   "h": "How an electric oven gets its power",
+   "html": "<p>A full-size electric oven runs on a 240-volt circuit made of two 120-volt 'legs' from a double breaker. The display, clock, lights and fan often need only one leg. The bake and broil elements need both.</p><p>So if one leg is lost — a half-tripped breaker, a burned wire at the junction box, a loose terminal — the oven can look alive while producing little or no heat. A weakening connection can also make heat drop gradually before it fails completely, which matches what the owner saw.</p>"
+  },
+  {
+   "h": "Signs the supply is to blame",
+   "html": "<ul><li>The display and light work, but neither bake nor broil gets hot.</li><li>Heat got weaker over days or weeks rather than stopping at once.</li><li>The breaker looks on but feels loose, or one half sits slightly off.</li><li>A burnt smell near the cabinet or junction box, or discolored wiring.</li><li>Other 240-volt appliances on separate circuits still work normally.</li></ul>"
+  },
+  {
+   "h": "What you can safely check",
+   "html": "<ul><li>Find the oven's double breaker. Switch it fully off, wait a few seconds, then firmly back on.</li><li>Look for a GFCI or sub-panel that might also feed the kitchen.</li><li>Note exactly what still works (light, fan, display) — it helps whoever comes out.</li></ul><p>Stop there. Opening the junction box or testing live 240-volt wiring is a job for a licensed electrician or a technician with the right meter and training.</p>{photo:1}"
+  },
+  {
+   "h": "Why a technician tests first",
+   "html": "<p>Replacing elements, sensors or a control board on an oven that simply isn't receiving full voltage wastes money — the new parts won't fix it. Measuring the supply at the oven's terminal block is one of the first checks on a no-heat call. When the reading is missing, the fix belongs on the house side, and the oven itself may be fine.</p>"
+  },
+  {
+   "h": "Don'ts",
+   "html": "<ul><li>Don't keep resetting a breaker that trips again right away.</li><li>Don't pull a wall oven out by yourself — they are heavy and the cable is short.</li><li>Don't ignore heat marks or a burning smell at the outlet or junction box.</li></ul>"
+  },
+  {
+   "h": "Repair or replace?",
+   "html": "<p>If the circuit is the problem, there may be nothing to replace on the oven at all. Have the supply restored first, then judge the oven on how it actually performs.</p>"
+  }
+ ],
+ "appliance": "Oven",
+ "card_text": "Lights and display working but no real heat? An electric oven needs both halves of a 240-volt supply to bake.",
+ "published": "2026-12-25",
+ "seo_title": "Wall Oven Not Heating | Missing 240V Supply Explained",
+ "card_title": "When It's the Circuit, Not the Oven",
+ "repair_date": "2026-12-25",
+ "product_name": "Samsung NV31T4551SS/AA electric wall oven"
+}
