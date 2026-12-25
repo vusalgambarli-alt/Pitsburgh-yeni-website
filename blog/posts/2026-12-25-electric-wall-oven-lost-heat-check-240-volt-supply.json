@@ -30,7 +30,9 @@
    "cover": true,
    "caption": "The wall oven pulled out of its cabinet so the supply could be checked behind it.",
    "card_alt": "Samsung wall oven pulled out of the cabinet",
-   "crm_attachment": "3891dab5-ecab-4bc2-91cf-ce391e1e0b77"
+   "crm_attachment": "3891dab5-ecab-4bc2-91cf-ce391e1e0b77",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "Samsung oven rating label in the door frame showing model NV31T4551SS/AA",
@@ -44,7 +46,9 @@
    ],
    "file": "samsung-nv31t4551ss-oven-label.webp",
    "caption": "The rating label in the door frame. Serial number and its barcode blurred.",
-   "crm_attachment": "8cab4961-ef6d-4b5f-951e-eb6b7ed0a3a7"
+   "crm_attachment": "8cab4961-ef6d-4b5f-951e-eb6b7ed0a3a7",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": false,
